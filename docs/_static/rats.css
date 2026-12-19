@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  background: #28211c;
+  color: #ebdbb2;
+}
+
+body, div.body, div.document, div.sphinxsidebar, div.footer {
+  background: #28211c;
+  color: #ebdbb2;
+  font-family: "Monaspice Xe Nerd Font Mono", monospace;
+}
+
+div.body h1, div.body h2, div.body h3, div.sphinxsidebar h3,
+div.sphinxsidebar h3 a, div.sphinxsidebar input {
+  color: #ebdbb2;
+  font-family: inherit;
+}
+
+div.body h2, div.body h3 {
+  border-bottom: 1px solid #50443a;
+}
+
+div.body a, div.sphinxsidebar a, div.footer a, a:visited {
+  color: #83a598;
+}
+
+div.body h1, a:focus-visible, input:focus-visible {
+  outline-color: #d79921;
+}
+
+div.body h1 {
+  color: #d79921;
+}
+
+div.highlight, div.highlight pre, div.body pre, div.sphinxsidebar input {
+  color: #ebdbb2;
+  background: #322a24;
+  border-color: #50443a;
+}
+
+div.highlight pre span, div.body code {
+  color: inherit;
+  font-family: "Monaspice Xe Nerd Font Mono", monospace;
+}
+
+div.body code {
+  background: #322a24;
+}
+
+table.docutils, table.docutils td, table.docutils th {
+  border-color: #50443a;
+}

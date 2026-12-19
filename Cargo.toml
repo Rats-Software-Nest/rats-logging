@@ -1,0 +1,40 @@
+[package]
+name = "rats-logging"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Mecanismos de logs estruturados e diagnóstico para o ecossistema rats"
+repository = "https://github.com/Rats-Software-Nest/rats-logging"
+publish = false
+
+[features]
+default = []
+compression = ["dep:flate2", "dep:tempfile"]
+log-compat = ["dep:tracing-log"]
+panic-hook = []
+
+[dependencies]
+flate2 = { version = "1", optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = { version = "3", optional = true }
+thiserror = "2"
+time = { version = "0.3.44", features = ["formatting"] }
+tracing = "0.1.41"
+tracing-log = { version = "0.2", optional = true }
+tracing-subscriber = { version = "0.3.20", default-features = false, features = ["registry"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+log = "0.4"
+tempfile = "3"
+
+[[bench]]
+name = "delivery"
+harness = false
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
